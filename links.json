@@ -1,0 +1,16 @@
+{
+    "links": [
+        {
+            "title": "Главная",
+            "href": "https://khlebanton.github.io/SiAI/"
+        },
+        {
+            "title": "Политика",
+            "href": "https://khlebanton.github.io/SiAI/politick.html"
+        },
+        {
+            "title": "404",
+            "href": "https://khlebanton.github.io/SiAI/404.html"
+        }
+    ]
+}
